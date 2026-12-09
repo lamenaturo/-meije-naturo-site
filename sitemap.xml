@@ -1,13 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://meijenaturo.fr/</loc><lastmod>2026-10-23</lastmod></url>
-  <url><loc>https://meijenaturo.fr/guide-sopk.html</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://meijenaturo.fr/blog/</loc><lastmod>2026-10-23</lastmod></url>
-  <url><loc>https://meijenaturo.fr/blog/smop-sopk-approche-fonctionnelle.html</loc><lastmod>2026-10-23</lastmod></url>
-  <url><loc>https://meijenaturo.fr/blog/spm-insuffisance-progesterone.html</loc><lastmod>2026-10-23</lastmod></url>
-  <url><loc>https://meijenaturo.fr/blog/inflammation-fatigue-chronique-femme.html</loc><lastmod>2026-10-23</lastmod></url>
-  <url><loc>https://meijenaturo.fr/blog/regles-douloureuses-adolescente.html</loc><lastmod>2026-10-23</lastmod></url>
-  <url><loc>https://meijenaturo.fr/blog/preparer-fertilite-3-mois.html</loc><lastmod>2026-10-23</lastmod></url>
-  <url><loc>https://meijenaturo.fr/faq.html</loc><lastmod>2026-10-23</lastmod></url>
-  <url><loc>https://meijenaturo.fr/cgv.html</loc><lastmod>2026-10-23</lastmod></url>
+  <url><loc>https://meijenaturo.fr/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority></url>
+  <url><loc>https://meijenaturo.fr/naturopathe-sopk.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+  <url><loc>https://meijenaturo.fr/naturopathe-endometriose.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+  <url><loc>https://meijenaturo.fr/naturopathe-spm-troubles-du-cycle.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+  <url><loc>https://meijenaturo.fr/naturopathe-thyroide.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+  <url><loc>https://meijenaturo.fr/naturopathe-acne-hormonale.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+  <url><loc>https://meijenaturo.fr/naturopathe-fertilite-pma.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+  <url><loc>https://meijenaturo.fr/naturopathe-normandie.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+  <url><loc>https://meijenaturo.fr/guide-sopk.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://meijenaturo.fr/blog/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://meijenaturo.fr/blog/smop-sopk-approche-fonctionnelle.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://meijenaturo.fr/blog/spm-insuffisance-progesterone.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://meijenaturo.fr/blog/inflammation-fatigue-chronique-femme.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://meijenaturo.fr/blog/regles-douloureuses-adolescente.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://meijenaturo.fr/blog/preparer-fertilite-3-mois.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://meijenaturo.fr/faq.html</loc><lastmod>2026-12-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://meijenaturo.fr/cgv.html</loc><lastmod>2026-12-10</lastmod><priority>0.2</priority></url>
 </urlset>

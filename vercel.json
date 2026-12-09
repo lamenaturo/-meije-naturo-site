@@ -1,0 +1,13 @@
+{
+  "headers": [
+    {
+      "source": "/guide-14-jours-07d2e7be22/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        }
+      ]
+    }
+  ]
+}
