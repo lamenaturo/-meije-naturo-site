@@ -164,22 +164,6 @@
             "@type": "Answer",
             "text": "Pas forcément. On peut travailler avec ce que tu as. Si des bilans me semblent utiles, je t'indique quoi demander à ton médecin."
           }
-        },
-        {
-          "@type": "Question",
-          "name": "Et si je ne vois pas de résultats ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "On ajuste. C'est précisément pour ça que ton protocole évolue chaque mois : on ne reste jamais sur quelque chose qui ne fonctionne pas."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Comment se passe le paiement ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Le règlement se fait en ligne, de façon sécurisée via Stripe, au moment de la réservation. L'accompagnement 3 mois peut se payer en une fois (297€) ou en 3 fois (3 × 99€)."
-          }
         }
       ]
     }
@@ -228,6 +212,8 @@
     h1, .hero-title { font-family: var(--serif); font-size: clamp(40px, 5vw, 62px); font-weight: 300; line-height: 1.1; margin-bottom: 16px; }
     h1 em, .hero-title em { font-style: italic; color: var(--terra); }
     h1.eyebrow { font-family: var(--sans); font-size: 10px; font-weight: 400; line-height: 1.6; margin-bottom: 20px; }
+    .mbr { display: none; }
+    @media (max-width: 900px) { .mbr { display: inline; } .eyebrow .sep { display: none; } }
     .spec-more { display: inline-block; margin-top: 12px; font-size: 12px; color: var(--terra); text-decoration: underline; text-underline-offset: 3px; }
     .fspec { width: 100%; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; padding-bottom: 14px; border-bottom: 1px solid rgba(255,255,255,0.06); }
     .fspec a { font-size: 12px; color: rgba(242,232,218,0.45); }
@@ -254,7 +240,9 @@
     /* SPÉCIALITÉS */
     #specialites { background: var(--surface); }
     .spec-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 48px; }
-    .spec-card { background: var(--bg); border: 1px solid var(--border); border-radius: 20px; padding: 28px 24px; }
+    .spec-card { display: block; background: var(--bg); border: 1px solid var(--border); border-radius: 20px; padding: 22px 22px 18px; transition: border-color 0.2s; }
+    .spec-card:hover { border-color: var(--terra); }
+    .spec-card h3 { margin-bottom: 4px !important; }
     .spec-card h3 { font-family: var(--serif); font-size: 21px; font-weight: 400; color: var(--terra); margin-bottom: 10px; }
     .spec-card p { font-size: 13px; line-height: 1.7; color: var(--ink-mid); }
     .spec-note { font-size: 12px; color: var(--ink-dim); font-style: italic; margin-top: 28px; line-height: 1.7; }
@@ -420,9 +408,16 @@
     }
     @media (max-width: 900px) {
       .hero { grid-template-columns: 1fr; }
-      .hero-img { min-height: 0; padding: 8px 28px 48px; }
-      .hero-img img { width: min(100%, 360px); }
-      .hero-content { padding: 60px 28px; }
+      .hero { min-height: 0; }
+      .hero-img { min-height: 0; order: -1; padding: 36px 28px 0; }
+      .hero-img img { width: 190px; box-shadow: 0 18px 40px rgba(63,33,18,0.18); }
+      .hero-content { padding: 28px 28px 56px; text-align: center; align-items: center; }
+      .hero-content .eyebrow { justify-content: center; text-align: center; letter-spacing: 2.5px; line-height: 1.9; margin-bottom: 18px; }
+      .hero-content .eyebrow::before { display: none; }
+      .hero-title { font-size: 31px; line-height: 1.2; margin-bottom: 14px; }
+      .hero-sub { font-size: 16px; }
+      .hero-sub { margin-left: auto; margin-right: auto; margin-bottom: 28px; }
+      .hero .actions { justify-content: center; }
       section { padding: 60px 28px; }
       #contact { padding: 60px 28px; }
       .pourcoi-grid, .temoignages-grid, .offre-details, .about-grid { grid-template-columns: 1fr; gap: 24px; }
@@ -436,12 +431,15 @@
       .nav-cta { display: none; }
     }
     @media (max-width: 640px) {
-      .spec-grid, .fert-grid, .form-grid, .offre-grid { grid-template-columns: 1fr; }
+      .fert-grid, .form-grid, .offre-grid { grid-template-columns: 1fr; }
+      .spec-grid { grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 32px; }
+      .spec-card { padding: 16px 14px 14px; }
+      .spec-card h3 { font-size: 18px !important; }
     }
     @media (max-width: 580px) {
       section { padding: 48px 16px; }
       #contact { padding: 48px 16px; }
-      .hero-content { padding: 40px 16px; }
+      .hero-content { padding: 24px 16px 48px; }
       .steps { grid-template-columns: 1fr; }
     }
 
@@ -461,7 +459,7 @@
   <a href="#home" class="nav-logo">meije<em>.</em>delmonte</a>
   <div class="nav-links">
     <a href="#specialites">Spécialités</a>
-    <a href="#fertilite">Fertilité</a>
+    <a href="/naturopathe-fertilite-pma.html">Fertilité</a>
     <a href="#about">Qui suis-je</a>
     <a href="#offre">Accompagnement</a>
     <a href="/guide-sopk.html">Guide SOPK</a>
@@ -479,15 +477,12 @@
 <!-- HERO -->
 <div id="home" class="hero">
   <div class="hero-content fu vis">
-    <h1 class="eyebrow">Naturopathe fonctionnelle · Santé hormonale féminine</h1>
+    <h1 class="eyebrow">Naturopathe fonctionnelle<span class="sep"> · </span><br class="mbr">Santé hormonale féminine</h1>
     <p class="hero-title">Tu fais tout bien.<br>Mais tu ne vas<br><em>toujours pas bien.</em></p>
     <p class="hero-sub">On cherche ensemble ce qui bloque vraiment.</p>
-    <p class="hero-tags">Troubles du cycle · SPM · SMOP (SOPK) · Endométriose · Thyroïde · Acné hormonale · Fertilité &amp; PMA · Dès l'adolescence</p>
     <div class="actions">
       <a href="https://tidycal.com/meijenaturo/appel-decouverte-offert-15mn" target="_blank" rel="noopener" class="btn-p">Réserver mon appel gratuit</a>
-      <a href="#offre" class="btn-g">Voir les accompagnements</a>
     </div>
-    <p class="hero-reassure">Appel de 15 min offert · En visio partout en France · Basée près de Rouen · Facture pour ta mutuelle</p>
   </div>
   <div class="hero-img">
     <img src="meije-rond.webp" width="800" height="800" alt="Meije Delmonte, naturopathe fonctionnelle et praticienne en santé hormonale féminine" fetchpriority="high" />
@@ -499,48 +494,40 @@
   <div class="inner">
     <p class="sec-label fu">Mes spécialités</p>
     <h2 class="fu">La santé hormonale <em>féminine</em></h2>
-    <p class="sec-intro fu">Naturopathe fonctionnelle, je t'accompagne sur les déséquilibres hormonaux et leurs répercussions, en comprenant ce qui se passe dans ton corps, ton mode de vie et ton histoire.</p>
+    <p class="sec-intro fu">Naturopathe fonctionnelle, je cherche avec toi la cause de tes déséquilibres hormonaux : dans ton corps, ton mode de vie et ton histoire.</p>
     <div class="spec-grid">
-      <div class="spec-card fu">
+      <a class="spec-card fu" href="/naturopathe-spm-troubles-du-cycle.html">
         <h3>Troubles du cycle</h3>
-        <p>Cycles irréguliers, absents ou très longs, règles douloureuses ou abondantes, cycle déréglé depuis l'arrêt de la pilule.</p>
-        <a class="spec-more" href="/naturopathe-spm-troubles-du-cycle.html">En savoir plus →</a>
-      </div>
-      <div class="spec-card fu">
+        <span class="spec-more">En savoir plus →</span>
+      </a>
+      <a class="spec-card fu" href="/naturopathe-spm-troubles-du-cycle.html">
         <h3>SPM</h3>
-        <p>Irritabilité, anxiété, fatigue, maux de tête, gonflements, envies de sucre : le syndrome prémenstruel n'a pas à rythmer ton mois.</p>
-        <a class="spec-more" href="/naturopathe-spm-troubles-du-cycle.html">En savoir plus →</a>
-      </div>
-      <div class="spec-card fu">
+        <span class="spec-more">En savoir plus →</span>
+      </a>
+      <a class="spec-card fu" href="/naturopathe-sopk.html">
         <h3>SMOP (SOPK)</h3>
-        <p>Syndrome métabolique des ovaires polykystiques : résistance à l'insuline, ovulation, cycles, hyperandrogénie, fatigue.</p>
-        <a class="spec-more" href="/naturopathe-sopk.html">En savoir plus →</a>
-      </div>
-      <div class="spec-card fu">
+        <span class="spec-more">En savoir plus →</span>
+      </a>
+      <a class="spec-card fu" href="/naturopathe-endometriose.html">
         <h3>Endométriose</h3>
-        <p>Accompagnement du terrain inflammatoire et hormonal pour mieux vivre la douleur et les symptômes, en complément de ton suivi médical.</p>
-        <a class="spec-more" href="/naturopathe-endometriose.html">En savoir plus →</a>
-      </div>
-      <div class="spec-card fu">
+        <span class="spec-more">En savoir plus →</span>
+      </a>
+      <a class="spec-card fu" href="/naturopathe-thyroide.html">
         <h3>Thyroïde</h3>
-        <p>Fatigue, chute de cheveux, frilosité, prise de poids, Hashimoto : on regarde ce qui peut soutenir ta thyroïde, en complément de ton suivi médical.</p>
-        <a class="spec-more" href="/naturopathe-thyroide.html">En savoir plus →</a>
-      </div>
-      <div class="spec-card fu">
+        <span class="spec-more">En savoir plus →</span>
+      </a>
+      <a class="spec-card fu" href="/naturopathe-acne-hormonale.html">
         <h3>Acné hormonale</h3>
-        <p>Boutons autour du menton, de la mâchoire, poussées avant les règles ou acné qui persiste à l'âge adulte.</p>
-        <a class="spec-more" href="/naturopathe-acne-hormonale.html">En savoir plus →</a>
-      </div>
-      <div class="spec-card fu">
+        <span class="spec-more">En savoir plus →</span>
+      </a>
+      <a class="spec-card fu" href="/naturopathe-fertilite-pma.html">
         <h3>Fertilité &amp; PMA</h3>
-        <p>Optimisation de la fertilité en couple, préparation avant ou pendant un parcours PMA, en lien avec ton équipe médicale.</p>
-        <a class="spec-more" href="/naturopathe-fertilite-pma.html">En savoir plus →</a>
-      </div>
-      <div class="spec-card fu">
+        <span class="spec-more">En savoir plus →</span>
+      </a>
+      <a class="spec-card fu" href="/blog/regles-douloureuses-adolescente.html">
         <h3>Dès l'adolescence</h3>
-        <p>Premières règles, règles douloureuses, cycles qui ne se mettent pas en place, acné : un accompagnement adapté aux adolescentes.</p>
-        <a class="spec-more" href="/blog/regles-douloureuses-adolescente.html">En savoir plus →</a>
-      </div>
+        <span class="spec-more">En savoir plus →</span>
+      </a>
     </div>
     <p class="spec-note fu">Mon accompagnement est complémentaire au suivi médical. Je ne pose pas de diagnostic et ne prescris pas de traitement.</p>
   </div>
@@ -554,15 +541,12 @@
     <p class="pourcoi-intro fu">Tes bilans sont « normaux », ton médecin te dit que tout va bien, mais toi tu sais que quelque chose ne va pas.</p>
     <div class="pourcoi-grid">
       <ul class="symptomes fu">
-        <li>Ton cycle est irrégulier, absent, chaotique ou douloureux</li>
+        <li>Ton cycle est irrégulier, absent ou douloureux, encore plus depuis l'arrêt de la pilule</li>
         <li>Ton SPM te cloue quelques jours par mois</li>
-        <li>On t'a parlé de SMOP (SOPK) ou d'endométriose et tu cherches à agir sur ton terrain</li>
+        <li>On t'a parlé de SOPK, d'endométriose ou de thyroïde et tu veux agir sur ton terrain</li>
         <li>Ta peau fait des poussées d'acné que rien ne calme</li>
-        <li>Depuis l'arrêt de la pilule, ton corps ne se régule plus</li>
-        <li>Fatigue, cheveux qui tombent, frilosité : on t'a parlé de thyroïde</li>
-        <li>Tu es adolescente, ou la maman d'une ado, et ses règles ou sa peau posent problème</li>
-        <li>Tu te réveilles déjà fatiguée, avec un stress qui ne redescend pas</li>
-        <li>Vous essayez d'avoir un bébé, ou vous préparez une PMA, et vous voulez mettre toutes les chances de votre côté</li>
+        <li>Tu es adolescente, ou la maman d'une ado dont les règles ou la peau posent problème</li>
+        <li>Vous avez un projet bébé ou une PMA : <a href="/naturopathe-fertilite-pma.html" style="color:var(--terra);text-decoration:underline">je vous accompagne à deux</a></li>
       </ul>
       <div class="fu" style="transition-delay:0.12s">
         <div class="pourcoi-closing">
@@ -574,30 +558,6 @@
         </div>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- FERTILITÉ COUPLE -->
-<section id="fertilite">
-  <div class="inner">
-    <p class="sec-label fu">Fertilité &amp; PMA</p>
-    <h2 class="fu">Un projet bébé se prépare <em>à deux</em></h2>
-    <p class="sec-intro fu">La fertilité est une affaire de couple. Je t'accompagne, toi et ton partenaire, pour optimiser votre terrain avant ou pendant un parcours médical.</p>
-    <div class="fert-grid">
-      <div class="fert-card fu">
-        <h3>Côté femme</h3>
-        <p>Qualité de l'ovulation, régularité du cycle, SMOP (SOPK), endométriose, thyroïde, résistance à l'insuline, inflammation et micronutrition.</p>
-      </div>
-      <div class="fert-card fu">
-        <h3>Côté partenaire</h3>
-        <p>Compréhension du spermogramme, vitalité masculine, hygiène de vie et micronutrition pour soutenir la qualité des spermatozoïdes.</p>
-      </div>
-      <div class="fert-card fu">
-        <h3>Préparation PMA</h3>
-        <p>Optimiser votre terrain avant ou pendant une PMA, en complément du suivi de votre équipe médicale et sans jamais s'y substituer.</p>
-      </div>
-    </div>
-    <p class="fert-note fu">L'accompagnement fertilité est une version de l'accompagnement 3 mois, avec une anamnèse complète pour chacun. Il ne garantit pas une grossesse, il vise à optimiser vos chances.</p>
   </div>
 </section>
 
@@ -635,18 +595,6 @@
     <h2 class="fu">Concrètement</h2>
     <p class="sec-intro fu">Les retours de mes consultantes, issus de mes avis Google.</p>
     <div class="temoignages-grid">
-      <div class="temoignage fu">
-        <p class="temoignage-initiales">A.T.</p>
-        <p class="temoignage-duree">1 mois d'accompagnement</p>
-        <p class="temoignage-avant">Elle avait des crises d'angoisse presque tous les soirs. Elle en était à un stade où c'était soit l'accompagnement fonctionnait, soit elle serait sous traitement médicamenteux. Elle a voulu essayer autre chose avant cette ultime étape.</p>
-        <ul class="temoignage-resultats">
-          <li>Niveau de stress divisé par deux</li>
-          <li>Crises devenues rares et mieux gérées</li>
-          <li>Sommeil passé de 5 à 7/10</li>
-          <li>Énergie au réveil de 4 à 7/10</li>
-          <li>Transit normalisé</li>
-        </ul>
-      </div>
       <div class="temoignage fu" style="transition-delay:0.12s">
         <p class="temoignage-initiales">A.J.</p>
         <p class="temoignage-duree">3 mois d'accompagnement</p>
@@ -668,17 +616,6 @@
           <li>SPM difficile géré avec une routine adaptée</li>
           <li>Professionnelle, douce et bienveillante</li>
           <li>Se soucie vraiment de ses consultantes</li>
-        </ul>
-      </div>
-      <div class="temoignage fu" style="transition-delay:0.36s">
-        <p class="temoignage-initiales">L.A.</p>
-        <p class="temoignage-duree">Bilan initial</p>
-        <p class="temoignage-avant">6 mois après accouchement avec perte de poids qui stagne, stress et fatigue ++. N'avait pas l'impression de pouvoir récupérer même après avoir bien dormi.</p>
-        <ul class="temoignage-resultats">
-          <li>Perdu 5 kilos avec un programme sur mesure</li>
-          <li>Sentiment de bien-être retrouvé</li>
-          <li>Son conjoint a retrouvé la forme aussi</li>
-          <li>Adorable et bienveillante — recommande à 💯</li>
         </ul>
       </div>
     </div>
@@ -775,34 +712,6 @@
       </div>
       <a href="/guide-sopk.html" class="btn-p">Découvrir le guide</a>
     </div>
-
-    <h3 class="offre-details-title fu">Ce que tu reçois <em>pendant 3 mois</em></h3>
-    <div class="offre-details">
-      <div class="offre-detail-block fu">
-        <h3>Avant notre première séance</h3>
-        <p>Tu remplis ton anamnèse sur ma plateforme : symptômes, histoire, habitudes, bilans, tout au même endroit. Pour beaucoup de femmes, c'est la première fois que quelqu'un demande vraiment tout ça.</p>
-      </div>
-      <div class="offre-detail-block fu">
-        <h3>La première séance</h3>
-        <p>Ce n'est pas une séance de découverte : j'ai analysé ton dossier en amont. On va directement à l'essentiel, je t'explique ce qui se passe probablement dans ton corps, pourquoi tes symptômes sont liés et comment on va travailler.</p>
-      </div>
-      <div class="offre-detail-block fu">
-        <h3>Ton protocole</h3>
-        <p>Tu reçois un protocole construit pour toi : alimentation, compléments adaptés à ton terrain, posologie, durée, liens directs pour commander. Tu n'as pas à chercher, tout est là.</p>
-      </div>
-      <div class="offre-detail-block fu">
-        <h3>Et je reste là</h3>
-        <p>Chaque semaine, on fait un petit point sur WhatsApp. Chaque mois, on se voit en visio pour faire le point et ajuster ton protocole. Et si tu as une question entre deux, tu m'écris sur WhatsApp, je réponds.<br><br><strong>Tu n'es jamais seule face à ton protocole.</strong></p>
-      </div>
-      <div class="offre-detail-block fu">
-        <h3>Tes bonus</h3>
-        <p>L'e-book « Le petit-déjeuner qui stabilise tes hormones » pour bien démarrer tes journées, et l'e-book « Les recettes de ton cycle », avec des recettes gourmandes adaptées à chaque phase.</p>
-      </div>
-      <div class="offre-detail-block fu">
-        <h3>Ta facture</h3>
-        <p>À la fin de ton accompagnement, tu reçois une facture pour ta demande de remboursement auprès de ta mutuelle. C'est aussi le cas pour le bilan initial et chaque rendez-vous de suivi.</p>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -824,46 +733,8 @@
         <summary>Je n'ai pas de bilans sanguins, est-ce un problème ?</summary>
         <p>Pas forcément. On peut travailler avec ce que tu as. Si des bilans me semblent utiles, je t'indique quoi demander à ton médecin.</p>
       </details>
-      <details>
-        <summary>Et si je ne vois pas de résultats ?</summary>
-        <p>On ajuste. C'est précisément pour ça que ton protocole évolue chaque mois : on ne reste jamais sur quelque chose qui ne fonctionne pas.</p>
-      </details>
-      <details>
-        <summary>Comment se passe le paiement ?</summary>
-        <p>Le règlement se fait en ligne, de façon sécurisée via Stripe, au moment de la réservation. L'accompagnement 3 mois peut se payer en une fois (297€) ou en 3 fois (3 × 99€).</p>
-      </details>
     </div>
     <p class="faq-more fu">Une autre question ? <a href="/faq.html">Toutes les questions fréquentes</a>, ou écris-moi à lamenaturo@gmail.com.</p>
-  </div>
-</section>
-
-<!-- PROCESS -->
-<section id="process">
-  <div class="inner">
-    <p class="sec-label fu">Le parcours</p>
-    <h2 class="fu">Comment ça <em>fonctionne</em></h2>
-    <div class="steps">
-      <div class="step fu">
-        <div class="step-n">1</div>
-        <h3>Tu réserves</h3>
-        <p>Tu choisis ton créneau et tu règles en ligne de façon sécurisée au moment de la réservation.</p>
-      </div>
-      <div class="step fu" style="transition-delay:0.1s">
-        <div class="step-n">2</div>
-        <h3>Tu remplis ton questionnaire</h3>
-        <p>Tu accèdes à la plateforme et tu remplis ton anamnèse complète au moins 72h avant notre première séance.</p>
-      </div>
-      <div class="step fu" style="transition-delay:0.2s">
-        <div class="step-n">3</div>
-        <h3>J'analyse et je prépare</h3>
-        <p>J'étudie ton dossier en profondeur avant qu'on se retrouve. On arrive directement à l'essentiel.</p>
-      </div>
-      <div class="step fu" style="transition-delay:0.3s">
-        <div class="step-n">4</div>
-        <h3>On avance ensemble</h3>
-        <p>Protocole sur mesure, suivi régulier, ajustements continus. Tu n'es jamais seule dans le processus.</p>
-      </div>
-    </div>
   </div>
 </section>
 
