@@ -177,7 +177,7 @@
   <style>
     :root {
       --bg: #F2E8DA; --surface: #FAF4EC;
-      --bark: #8A5A2A; --terra: #B5583A; --terra-dim: rgba(181,88,58,0.1);
+      --bark: #8A5A2A; --terra: #8B5436; --terra-dim: rgba(139,84,54,0.1);
       --ink: #1C1008; --ink-mid: rgba(28,16,8,0.55); --ink-dim: rgba(28,16,8,0.35);
       --border: rgba(28,16,8,0.1);
       --sans: 'DM Sans', sans-serif; --serif: 'Cormorant Garamond', Georgia, serif;
@@ -200,12 +200,12 @@
     .nav-links a { font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--ink-mid); transition: color 0.2s; }
     .nav-links a:hover { color: var(--terra); }
     .nav-cta { background: var(--terra); color: #FAF4EC; border: none; padding: 9px 20px; border-radius: 30px; font-family: var(--sans); font-size: 12px; font-weight: 500; cursor: pointer; transition: all 0.2s; display: inline-block; }
-    .nav-cta:hover { background: #9A4828; }
+    .nav-cta:hover { background: #6B3F27; }
     .nav-right { display: flex; align-items: center; gap: 12px; }
     .nav-insta { display: none; width: 36px; height: 36px; border: 1px solid var(--border); border-radius: 50%; align-items: center; justify-content: center; color: var(--terra); transition: all 0.2s; }
     .nav-insta:hover { border-color: var(--terra); background: var(--terra-dim); }
 
-    .hero { min-height: 100vh; padding-top: 60px; display: grid; grid-template-columns: 1fr 1fr; }
+    .hero { min-height: 88vh; padding-top: 60px; align-items: center; display: grid; grid-template-columns: 1fr 1fr; }
     .hero-content { padding: 80px 60px 80px 80px; display: flex; flex-direction: column; justify-content: center; }
     .eyebrow { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--terra); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
     .eyebrow::before { content: ''; display: block; width: 30px; height: 1px; background: var(--terra); flex-shrink: 0; }
@@ -215,18 +215,15 @@
     .mbr { display: none; }
     @media (max-width: 900px) { .mbr { display: inline; } .eyebrow .sep { display: none; } }
     .spec-more { display: inline-block; margin-top: 12px; font-size: 12px; color: var(--terra); text-decoration: underline; text-underline-offset: 3px; }
-    .fspec { width: 100%; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; padding-bottom: 14px; border-bottom: 1px solid rgba(255,255,255,0.06); }
-    .fspec a { font-size: 12px; color: rgba(242,232,218,0.45); }
-    .fspec a:hover { color: var(--terra); }
     .hero-sub { font-family: var(--serif); font-size: clamp(15px, 2vw, 19px); font-weight: 300; color: var(--ink-mid); line-height: 1.6; margin-bottom: 36px; max-width: 460px; }
     .hero-tags { font-size: 12px; letter-spacing: 1px; color: var(--terra); line-height: 1.8; margin: -16px 0 32px; max-width: 460px; }
     .actions { display: flex; gap: 12px; flex-wrap: wrap; }
     .btn-p { background: var(--terra); color: #FAF4EC; padding: 14px 28px; border-radius: 30px; font-family: var(--sans); font-size: 13px; font-weight: 500; display: inline-block; transition: all 0.2s; cursor: pointer; border: none; text-align: center; }
-    .btn-p:hover { background: #9A4828; transform: translateY(-1px); }
+    .btn-p:hover { background: #6B3F27; transform: translateY(-1px); }
     .btn-g { border: 1px solid var(--border); color: var(--ink-mid); padding: 14px 28px; border-radius: 30px; font-family: var(--sans); font-size: 13px; display: inline-block; transition: all 0.2s; cursor: pointer; background: transparent; text-align: center; }
     .btn-g:hover { border-color: var(--terra); color: var(--terra); }
 
-    .hero-img { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 80px 40px 40px; }
+    .hero-img { min-height: 0; display: flex; align-items: center; justify-content: center; padding: 80px 40px 40px; }
     .hero-img img { width: min(100%, 520px); height: auto; aspect-ratio: 1 / 1; border-radius: 50%; }
 
     section { padding: 96px 80px; }
@@ -305,12 +302,12 @@
     .offre-banner-txt strong { font-family: var(--serif); font-size: 20px; font-weight: 400; color: var(--ink); display: block; margin-bottom: 2px; }
     .offre-grid.after-banner { margin-top: 24px; }
     .offre-compare { font-size: 13px; line-height: 1.7; color: var(--ink-mid); text-align: center; max-width: 680px; margin: 28px auto 0; }
-    .guide-encart { display: grid; grid-template-columns: auto 1fr auto; gap: 28px; align-items: center; background: #4A2616; border-radius: 24px; padding: 28px 32px; margin-top: 40px; }
-    .guide-encart-tag { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: #F0A25A; margin-bottom: 6px; }
-    .guide-encart-title { font-family: var(--serif); font-size: 26px; font-weight: 300; color: rgba(251,240,228,0.95); margin-bottom: 6px; }
-    .guide-encart-title em { font-style: italic; color: #F0A25A; }
-    .guide-encart-txt { font-size: 13px; line-height: 1.7; color: rgba(251,240,228,0.7); }
-    .guide-encart-n { font-family: var(--serif); font-size: 72px; font-weight: 300; line-height: 1; color: rgba(240,162,90,0.35); }
+    .guide-encart { display: grid; grid-template-columns: auto 1fr auto; gap: 28px; align-items: center; background: #3A2318; border-radius: 24px; padding: 28px 32px; margin-top: 40px; }
+    .guide-encart-tag { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: #D9B391; margin-bottom: 6px; }
+    .guide-encart-title { font-family: var(--serif); font-size: 26px; font-weight: 300; color: rgba(248,241,234,0.95); margin-bottom: 6px; }
+    .guide-encart-title em { font-style: italic; color: #D9B391; }
+    .guide-encart-txt { font-size: 13px; line-height: 1.7; color: rgba(248,241,234,0.7); }
+    .guide-encart-n { font-family: var(--serif); font-size: 72px; font-weight: 300; line-height: 1; color: rgba(217,179,145,0.35); }
     @media (max-width: 900px) { .guide-encart { grid-template-columns: 1fr; gap: 14px; padding: 24px; } .guide-encart-n { display: none; } }
     .offre-soon { font-size: 11px; font-style: italic; opacity: 0.6; }
     .offre-details-title { font-family: var(--serif); font-size: clamp(24px, 3vw, 34px); font-weight: 300; margin: 72px 0 8px; }
@@ -324,7 +321,7 @@
     #process { background: var(--surface); }
     .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 48px; }
     .step { text-align: center; }
-    .step-n { width: 46px; height: 46px; border-radius: 50%; background: var(--terra-dim); border: 1px solid rgba(181,88,58,0.2); display: flex; align-items: center; justify-content: center; font-family: var(--serif); font-size: 20px; color: var(--terra); margin: 0 auto 14px; }
+    .step-n { width: 46px; height: 46px; border-radius: 50%; background: var(--terra-dim); border: 1px solid rgba(139,84,54,0.2); display: flex; align-items: center; justify-content: center; font-family: var(--serif); font-size: 20px; color: var(--terra); margin: 0 auto 14px; }
     .step h3 { font-family: var(--serif); font-size: 17px; font-weight: 400; margin-bottom: 8px; }
     .step p { font-size: 13px; color: var(--ink-mid); line-height: 1.6; }
 
@@ -410,7 +407,7 @@
       .hero { grid-template-columns: 1fr; }
       .hero { min-height: 0; }
       .hero-img { min-height: 0; order: -1; padding: 36px 28px 0; }
-      .hero-img img { width: 190px; box-shadow: 0 18px 40px rgba(63,33,18,0.18); }
+      .hero-img img { width: 190px; box-shadow: 0 18px 40px rgba(59,36,24,0.18); }
       .hero-content { padding: 28px 28px 56px; text-align: center; align-items: center; }
       .hero-content .eyebrow { justify-content: center; text-align: center; letter-spacing: 2.5px; line-height: 1.9; margin-bottom: 18px; }
       .hero-content .eyebrow::before { display: none; }
@@ -425,7 +422,6 @@
       body { padding-bottom: 84px; }
       .cookie { left: 12px; right: 12px; bottom: 84px; max-width: none; }
       .steps { grid-template-columns: 1fr 1fr; }
-      footer { padding: 28px; flex-direction: column; text-align: center; }
       .nav-links { display: none; }
       .nav-insta { display: flex; }
       .nav-cta { display: none; }
@@ -443,20 +439,64 @@
       .steps { grid-template-columns: 1fr; }
     }
 
-    /* PALETTE AUTOMNE : fond crème lumineux, orange potiron, marron chocolat chaud */
-    :root { --bg:#FBF0E4; --surface:#FFF8F0; --ink:#3F2112; --ink-mid:rgba(63,33,18,0.68); --ink-dim:rgba(63,33,18,0.45); --border:rgba(63,33,18,0.12); --terra:#C4551A; --terra-dim:rgba(196,85,26,0.1); --bark:#7A4524; }
-    body > nav { background: rgba(251,240,228,0.94); }
-    #fertilite, #contact, footer, .offre-card-simple.featured, .cookie { background:#4A2616; }
-    .offre-card-simple.featured { border-color:#E0802E; }
-    #fertilite .sec-label, #fertilite h2 em, .fert-card h3, .featured .offre-price, .featured .offre-label, .contact-title em, .flogo em { color:#F0A25A; }
-    .eyebrow, .sec-label { color:#C4551A; }
-    .featured .offre-note, .contact-note { color:rgba(251,240,228,0.7); }
-    .featured .offre-price-alt, .contact-sub { color:rgba(251,240,228,0.65); }
+    /* PALETTE MARRON CHAUD : crème doux, caramel, chocolat */
+    :root { --bg:#F8F1EA; --surface:#FFFBF7; --ink:#3B2418; --ink-mid:rgba(59,36,24,0.72); --ink-dim:rgba(59,36,24,0.5); --border:rgba(59,36,24,0.1); --terra:#8B5436; --terra-dim:rgba(139,84,54,0.09); --bark:#6B3F27; --choco:#3A2318; --latte:#D9B391; }
+    body > nav { background: rgba(248,241,234,0.94); }
+    .btn-p:hover, .nav-cta:hover { background: #6B3F27; }
+    #contact, footer, .offre-card-simple.featured, .cookie, .guide-encart { background: var(--choco); }
+    .offre-card-simple.featured { border-color: rgba(217,179,145,0.45); }
+    .featured .offre-price, .featured .offre-label, .contact-title em, .flogo em, .guide-encart-tag, .guide-encart-title em { color: var(--latte); }
+    .featured .offre-badge { background: var(--latte); color: var(--choco); }
+    .featured .btn-p { background: var(--latte); color: var(--choco); }
+    .featured .btn-p:hover { background: #E8C9AC; }
+    .guide-encart .btn-p { background: var(--latte); color: var(--choco); }
+    .guide-encart-n { color: rgba(217,179,145,0.35); }
+    .featured .offre-note, .contact-note { color: rgba(248,241,234,0.68); }
+    .featured .offre-price-alt, .contact-sub { color: rgba(248,241,234,0.66); }
+    .contact-actions .btn-p { background: var(--latte); color: var(--choco); }
+    .contact-actions .btn-p:hover { background: #E8C9AC; }
+
+    /* Douceur : cartes sans contour dur, ombre légère */
+    .spec-card, .temoignage, .offre-card-simple:not(.featured), .faq-home details, .about-form, .offre-banner, .pourcoi-closing { border-color: transparent; box-shadow: 0 6px 24px rgba(59,36,24,0.06); }
+    .spec-card { background: var(--surface); }
+    #specialites { background: var(--bg); }
+    .spec-card:hover { border-color: transparent; box-shadow: 0 10px 30px rgba(59,36,24,0.12); transform: translateY(-2px); }
+    .spec-card { transition: box-shadow 0.2s, transform 0.2s; }
+    .spec-card h3 { color: var(--ink); }
+    .spec-more { color: var(--terra); }
+    .hero-img img { box-shadow: 0 24px 60px rgba(59,36,24,0.16); }
+
+    /* HERO sobre */
+    .hero-kicker { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--terra); margin-bottom: 18px; }
+    .hero-h1 { font-family: var(--serif); font-weight: 300; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.18; color: var(--ink); margin-bottom: 18px; }
+    .hero-h1 em { font-style: italic; color: var(--terra); }
+    .hero-sub { font-family: var(--sans); font-size: 15px; line-height: 1.8; color: var(--ink-mid); margin-bottom: 0; max-width: 420px; }
+
+    /* PIED DE PAGE centré */
+    footer { display: block; text-align: center; padding: 44px 24px 30px; border-top: none; }
+    .flogo { font-size: 22px; color: rgba(248,241,234,0.92); margin-bottom: 8px; }
+    .ftag { font-size: 12px; line-height: 1.8; color: rgba(248,241,234,0.6); margin-bottom: 18px; }
+    .ftag a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+    footer .flinks { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 20px; margin-bottom: 22px; }
+    footer .flinks a { font-size: 12px; color: rgba(248,241,234,0.75); }
+    footer .flinks a:hover { color: var(--latte); }
+    .fbottom { font-size: 11px; color: rgba(248,241,234,0.42); }
+    @media (max-width: 900px) {
+      .hero-h1 { font-size: 26px; }
+      .hero-sub { font-size: 14px; margin: 0 auto; }
+      .hero-content { padding-bottom: 48px; }
+    }
+    /* Nom en majuscules, comme une signature */
+    .nav-logo { font-family: var(--sans); font-size: 11px; font-weight: 500; letter-spacing: 3px; text-transform: uppercase; color: var(--terra); }
+    footer { padding: 36px 24px 28px; }
+    footer .flinks { margin-bottom: 16px; gap: 8px 22px; }
+    footer .flinks a, .fbottom { font-size: 12px; }
+    .fbottom { color: rgba(248,241,234,0.45); }
   </style>
 </head>
 <body>
 <nav>
-  <a href="#home" class="nav-logo">meije<em>.</em>delmonte</a>
+  <a href="#home" class="nav-logo">Meije Delmonte</a>
   <div class="nav-links">
     <a href="#specialites">Spécialités</a>
     <a href="/naturopathe-fertilite-pma.html">Fertilité</a>
@@ -477,12 +517,8 @@
 <!-- HERO -->
 <div id="home" class="hero">
   <div class="hero-content fu vis">
-    <h1 class="eyebrow">Naturopathe fonctionnelle<span class="sep"> · </span><br class="mbr">Santé hormonale féminine</h1>
-    <p class="hero-title">Tu fais tout bien.<br>Mais tu ne vas<br><em>toujours pas bien.</em></p>
-    <p class="hero-sub">On cherche ensemble ce qui bloque vraiment.</p>
-    <div class="actions">
-      <a href="https://tidycal.com/meijenaturo/appel-decouverte-offert-15mn" target="_blank" rel="noopener" class="btn-p">Réserver mon appel gratuit</a>
-    </div>
+    <h1 class="hero-h1">Naturopathe fonctionnelle<br><em>santé hormonale féminine</em></h1>
+    <p class="hero-sub">Je t'aide à comprendre ce qui dérègle tes hormones et à agir sur la cause. En visio, partout en France.</p>
   </div>
   <div class="hero-img">
     <img src="meije-rond.webp" width="800" height="800" alt="Meije Delmonte, naturopathe fonctionnelle et praticienne en santé hormonale féminine" fetchpriority="high" />
@@ -537,7 +573,7 @@
 <section id="pourcoi">
   <div class="inner">
     <p class="sec-label fu">C'est pour toi si</p>
-    <h2 class="fu">Tu te <em>reconnais</em> là-dedans</h2>
+    <h2 class="fu">Tu fais tout bien.<br>Mais tu ne vas <em>toujours pas bien.</em></h2>
     <p class="pourcoi-intro fu">Tes bilans sont « normaux », ton médecin te dit que tout va bien, mais toi tu sais que quelque chose ne va pas.</p>
     <div class="pourcoi-grid">
       <ul class="symptomes fu">
@@ -552,9 +588,6 @@
         <div class="pourcoi-closing">
           Tu n'as pas besoin d'un énième rendez-vous où on te dit que tout est normal.<br><br>
           Tu as besoin que quelqu'un <em>cherche vraiment.</em>
-        </div>
-        <div style="margin-top:24px;text-align:center;">
-          <a href="#contact" class="btn-p">Je veux commencer</a>
         </div>
       </div>
     </div>
@@ -620,9 +653,6 @@
       </div>
     </div>
     <p class="temoignage-note fu">Témoignages recueillis sur ma page Google. <a href="https://share.google/xtEYfOUSv1UpeHpIU" target="_blank" rel="noopener" style="text-decoration:underline;">Voir tous mes avis</a>. Les résultats varient d'une personne à l'autre et ne remplacent pas un suivi médical.</p>
-    <div class="temoignages-cta fu">
-      <a href="https://tidycal.com/meijenaturo/appel-decouverte-offert-15mn" target="_blank" rel="noopener" class="btn-p">Réserver mon appel gratuit</a>
-    </div>
   </div>
 </section>
 
@@ -734,43 +764,20 @@
         <p>Pas forcément. On peut travailler avec ce que tu as. Si des bilans me semblent utiles, je t'indique quoi demander à ton médecin.</p>
       </details>
     </div>
-    <p class="faq-more fu">Une autre question ? <a href="/faq.html">Toutes les questions fréquentes</a>, ou écris-moi à lamenaturo@gmail.com.</p>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="inner">
-    <h2 class="contact-title fu">Prête à <em>commencer</em> ?</h2>
-    <p class="contact-sub fu">Commence par un appel découverte gratuit, ou réserve directement ton bilan initial ou ton accompagnement. Le paiement se fait en ligne, de façon sécurisée, à la réservation.</p>
-    <div class="contact-actions fu" style="transition-delay:0.1s">
-      <a href="https://tidycal.com/meijenaturo/appel-decouverte-offert-15mn" target="_blank" rel="noopener" class="btn-p">Appel découverte gratuit</a>
-      <a href="https://buy.stripe.com/eVq14naw012UbOtdLu0Ba02" target="_blank" rel="noopener" class="btn-g">Accompagnement 3 mois</a>
-      <a href="https://tidycal.com/meijenaturo/bilan-initial" target="_blank" rel="noopener" class="btn-g">Bilan initial</a>
-      <a href="https://www.instagram.com/lacausecachee" target="_blank" rel="noopener" class="btn-g">Instagram @lacausecachee</a>
-    </div>
-    <p class="contact-note fu">Un doute ? Écris-moi à lamenaturo@gmail.com ou envoie-moi un message sur <a href="https://www.instagram.com/lacausecachee" target="_blank" rel="noopener" style="text-decoration:underline;">Instagram @lacausecachee</a>.</p>
+    <p class="faq-more fu">Une autre question ? <a href="/faq.html">Toutes les questions fréquentes</a></p>
   </div>
 </section>
 
 <footer>
-  <nav class="fspec" aria-label="Spécialités">
-    <a href="/naturopathe-sopk.html">Naturopathe SOPK</a>
-    <a href="/naturopathe-endometriose.html">Endométriose</a>
-    <a href="/naturopathe-spm-troubles-du-cycle.html">SPM &amp; cycle</a>
-    <a href="/naturopathe-thyroide.html">Thyroïde</a>
-    <a href="/naturopathe-acne-hormonale.html">Acné hormonale</a>
-    <a href="/naturopathe-fertilite-pma.html">Fertilité &amp; PMA</a>
-    <a href="/naturopathe-normandie.html">Naturopathe près de Rouen</a>
-  </nav>
-  <p class="flogo">meije<em>.</em>delmonte © 2026</p>
-  <div class="flinks">
+  <nav class="flinks" aria-label="Liens utiles">
     <a href="/blog/">Articles</a>
+    <a href="/guide-sopk.html">Guide SOPK</a>
     <a href="/faq.html">FAQ</a>
-    <a href="/cgv.html">Mentions légales</a>
     <a href="https://www.instagram.com/lacausecachee" target="_blank" rel="noopener">Instagram</a>
-  </div>
-  <p class="fmention">Naturopathe fonctionnelle · Basée près de Rouen, Normandie · En visio partout en France</p>
+    <a href="mailto:lamenaturo@gmail.com">Contact</a>
+    <a href="/cgv.html">Mentions légales</a>
+  </nav>
+  <p class="fbottom">© 2026 Meije Delmonte</p>
 </footer>
 
 <a href="https://tidycal.com/meijenaturo/appel-decouverte-offert-15mn" target="_blank" rel="noopener" class="sticky-cta">Réserver mon appel gratuit · 15 min offert</a>
