@@ -117,7 +117,7 @@
           {
             "@type": "Offer",
             "name": "Bilan initial (1 h, visio)",
-            "price": "69",
+            "price": "90",
             "priceCurrency": "EUR",
             "url": "https://tidycal.com/meijenaturo/bilan-initial"
           },
@@ -131,7 +131,7 @@
           {
             "@type": "Offer",
             "name": "Rendez-vous de suivi (45 min à 1 h, visio)",
-            "price": "40",
+            "price": "60",
             "priceCurrency": "EUR",
             "url": "https://tidycal.com/meijenaturo/suivi"
           }
@@ -520,6 +520,13 @@
     .faq-home { max-width: none; margin: 36px auto 0; text-align: left; }
     .faq-home summary { padding: 22px 28px; }
     .faq-home details p { padding: 0 28px 22px; }
+    /* Bouton appel gratuit cerclé de marron */
+    .btn-outline { border-color: var(--terra); color: var(--terra); }
+    .btn-outline:hover { background: var(--terra); color: #FAF4EC; }
+    /* Notes sous les offres */
+    .offre-notes { max-width: 820px; margin: 36px auto 0; display: grid; gap: 14px; }
+    .offre-notes p { font-size: 13.5px; line-height: 1.75; color: var(--ink-mid); background: var(--surface); border-radius: 16px; padding: 16px 22px; box-shadow: 0 6px 24px rgba(59,36,24,0.06); }
+    .offre-notes strong { color: var(--ink); font-weight: 500; }
   </style>
 </head>
 <body>
@@ -697,7 +704,7 @@
 
     <div class="offre-banner fu">
       <p class="offre-banner-txt"><strong>Pas sûre de ce qu'il te faut ?</strong>Commence par un appel découverte offert de 15 minutes en visio : tu poses tes questions, on voit si mon accompagnement peut t'aider. Zéro pression.</p>
-      <a href="https://tidycal.com/meijenaturo/appel-decouverte-offert-15mn" target="_blank" rel="noopener" class="btn-g">Réserver mon appel gratuit</a>
+      <a href="https://tidycal.com/meijenaturo/appel-decouverte-offert-15mn" target="_blank" rel="noopener" class="btn-g btn-outline">Réserver mon appel gratuit</a>
     </div>
 
     <div class="offre-grid after-banner">
@@ -705,11 +712,11 @@
       <div class="offre-card-simple fu">
         <p class="offre-label">Pour y voir clair</p>
         <h3 class="offre-title">Bilan initial</h3>
-        <p class="offre-price">69€</p>
+        <p class="offre-price">90€</p>
         <p class="offre-price-alt">1 h en visio, après ton questionnaire santé en ligne</p>
         <p class="offre-desc">Cycle irrégulier, SPM, thyroïde, acné, fatigue, digestion : on comprend ensemble ce qui coince, et tu repars avec un plan écrit à appliquer seule, sans t'engager sur 3 mois. Pour toutes, dès l'adolescence.</p>
         <p class="offre-list-title">Concrètement, tu repars avec :</p>
-        <p class="offre-desc" style="margin-bottom:6px;">Tout est par écrit : en PDF, et sur ton espace personnel avec les liens et la façon de prendre tes compléments.</p>
+        <p class="offre-desc" style="margin-bottom:6px;">Tout est par écrit, dans un PDF, avec les liens et la façon de prendre tes compléments.</p>
         <ul class="offre-list">
           <li>L'explication de ce qui se passe dans ton corps et du lien entre tes symptômes</li>
           <li>Tes priorités : par quoi commencer, et ce qui peut attendre</li>
@@ -718,7 +725,7 @@
           <li>Si besoin, les analyses à demander en prise de sang</li>
           <li>Ta facture pour ta mutuelle</li>
         </ul>
-        <p class="offre-alert">Les 69€ sont déduits si tu passes à l'accompagnement 3 mois dans les 14 jours qui suivent ton bilan. Si je t'ai recommandé des analyses, on les décrypte ensemble lors d'un rendez-vous de suivi (40€).</p>
+        <p class="offre-alert">Les 90€ sont déduits si tu passes à l'accompagnement 3 mois dans les 14 jours qui suivent ton bilan. Si je t'ai recommandé des analyses, on les décrypte ensemble lors d'un rendez-vous de suivi (60€).</p>
         <a href="https://tidycal.com/meijenaturo/bilan-initial" target="_blank" rel="noopener" class="btn-g offre-cta">Réserver mon bilan</a>
       </div>
 
@@ -732,11 +739,10 @@
         <p class="offre-list-title">Concrètement, en 3 mois tu as :</p>
         <ul class="offre-list">
           <li>4 séances en visio : ton bilan initial (1 h), un rendez-vous de suivi à 1 mois et à 2 mois, puis ton bilan final à 3 mois (45 min à 1 h chacun)</li>
-          <li>Ton protocole écrit (PDF + espace personnel) : alimentation, compléments (lesquels, combien, combien de temps, liens pour commander) et, si besoin, les analyses à demander en prise de sang</li>
+          <li>Ton protocole écrit en PDF : alimentation, compléments (lesquels, combien, combien de temps, liens pour commander) et, si besoin, les analyses à demander en prise de sang</li>
           <li>Tes analyses décryptées dès que tu reçois tes résultats, sans attendre la séance suivante</li>
           <li>Ton protocole ajusté à chaque rendez-vous</li>
           <li>Un échange sur WhatsApp entre les séances, avec un point chaque semaine</li>
-          <li>Ton espace personnel en ligne pour suivre ton évolution</li>
           <li>E-book « Le petit-déjeuner qui stabilise tes hormones »</li>
           <li>E-book « Les recettes de ton cycle »</li>
           <li>Projet bébé ou PMA : ton ou ta partenaire est inclus, au même prix</li>
@@ -749,7 +755,7 @@
       <div class="offre-card-simple fu" style="transition-delay:0.2s">
         <p class="offre-label">Pour ajuster en cours de route</p>
         <h3 class="offre-title">Rendez-vous de suivi</h3>
-        <p class="offre-price">40€</p>
+        <p class="offre-price">60€</p>
         <p class="offre-price-alt">45 min à 1 h en visio</p>
         <p class="offre-desc">Un format court pour ajuster ton protocole, faire le point sur tes avancées ou décrypter de nouveaux résultats de labo.</p>
         <ul class="offre-list">
@@ -764,6 +770,10 @@
 
     </div>
 
+    <div class="offre-notes fu">
+      <p><strong>À la carte ou accompagné ?</strong> Avec le Bilan initial et les rendez-vous de suivi, chaque nouvelle question passe par un rendez-vous. Avec l'accompagnement 3 mois, tu m'écris sur WhatsApp quand tu en as besoin, avec un point chaque semaine, je lis tes analyses dès que tu les reçois, et tu as les deux e-books.</p>
+      <p><strong>À noter :</strong> les compléments alimentaires conseillés et, si besoin, une ou plusieurs prises de sang sont à prévoir en plus du prix de la séance ou de l'accompagnement.</p>
+    </div>
   </div>
 </section>
 
