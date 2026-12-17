@@ -309,6 +309,12 @@
     .guide-encart-txt { font-size: 13px; line-height: 1.7; color: rgba(248,241,234,0.7); }
     .guide-encart-n { font-family: var(--serif); font-size: 72px; font-weight: 300; line-height: 1; color: rgba(217,179,145,0.35); }
     @media (max-width: 900px) { .guide-encart { grid-template-columns: 1fr; gap: 14px; padding: 24px; } .guide-encart-n { display: none; } }
+    .cadeau-encart { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; background: var(--surface); border-radius: 24px; padding: 26px 32px; margin-top: 24px; box-shadow: 0 6px 24px rgba(59,36,24,0.06); }
+    .cadeau-tag { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--terra); margin-bottom: 6px; }
+    .cadeau-title { font-family: var(--serif); font-size: 24px; font-weight: 300; color: var(--ink); margin-bottom: 6px; }
+    .cadeau-title em { font-style: italic; color: var(--terra); }
+    .cadeau-txt { font-size: 13px; line-height: 1.7; color: var(--ink-mid); max-width: 640px; }
+    @media (max-width: 900px) { .cadeau-encart { padding: 24px; } .cadeau-encart .btn-g { width: 100%; } }
     .offre-soon { font-size: 11px; font-style: italic; opacity: 0.6; }
     .offre-details-title { font-family: var(--serif); font-size: clamp(24px, 3vw, 34px); font-weight: 300; margin: 72px 0 8px; }
     .offre-details-title em { font-style: italic; color: var(--terra); }
@@ -741,6 +747,15 @@
         <p class="guide-encart-txt">Pas encore prête pour un accompagnement ? Commence chez toi, à ton rythme, avec un plan de 14 jours pour comprendre ton corps, retrouver ton énergie et apaiser ton cycle. Avec un bon de 20 € à utiliser ensuite sur le Bilan initial ou l'accompagnement.</p>
       </div>
       <a href="/guide-sopk.html" class="btn-p">Découvrir le guide</a>
+    </div>
+
+    <div id="cadeau" class="cadeau-encart fu">
+      <div>
+        <p class="cadeau-tag">Bon cadeau</p>
+        <p class="cadeau-title">Offre un moment <em>pour elle</em></p>
+        <p class="cadeau-txt">Une sœur, une amie, ta maman qui a besoin de souffler ? Offre-lui le Bilan initial (69€) ou l'accompagnement 3 mois (297€, ou 3 × 99€). Tu reçois son bon personnalisé par e-mail sous 12 h.</p>
+      </div>
+      <a href="/bons-cadeaux.html" class="btn-g">Offrir un bon cadeau</a>
     </div>
   </div>
 </section>
