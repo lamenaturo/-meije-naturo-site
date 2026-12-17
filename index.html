@@ -498,6 +498,27 @@
     footer .flinks { margin-bottom: 16px; gap: 8px 22px; }
     footer .flinks a, .fbottom { font-size: 12px; }
     .fbottom { color: rgba(248,241,234,0.45); }
+    /* Encarts spécialités : fond chocolat, comme le bouton Appel gratuit */
+    .spec-card { background: var(--terra); }
+    .spec-card h3 { color: #FAF4EC; }
+    .spec-card .spec-more { color: rgba(250,244,236,0.8); }
+    .spec-card:hover { background: #6B3F27; }
+
+    /* Menu déroulant Ressources */
+    .nav-drop { position: relative; }
+    .nav-drop-btn { background: none; border: none; cursor: pointer; font-family: var(--sans); font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--ink-mid); padding: 20px 0; transition: color 0.2s; }
+    .nav-drop-btn:hover, .nav-drop.open .nav-drop-btn { color: var(--terra); }
+    .nav-drop-menu { display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); background: var(--surface); border-radius: 16px; box-shadow: 0 14px 36px rgba(59,36,24,0.14); padding: 8px; min-width: 180px; }
+    .nav-drop:hover .nav-drop-menu, .nav-drop:focus-within .nav-drop-menu, .nav-drop.open .nav-drop-menu { display: block; }
+    .nav-drop-menu a { display: block; padding: 10px 14px; border-radius: 10px; white-space: nowrap; }
+    .nav-drop-menu a:hover { background: var(--terra-dim); }
+
+    /* FAQ centrée, en grandes bandes */
+    #faq .inner { text-align: center; }
+    #faq .sec-label { justify-content: center; }
+    .faq-home { max-width: none; margin: 36px auto 0; text-align: left; }
+    .faq-home summary { padding: 22px 28px; }
+    .faq-home details p { padding: 0 28px 22px; }
   </style>
 </head>
 <body>
@@ -505,11 +526,16 @@
   <a href="#home" class="nav-logo">Meije Delmonte</a>
   <div class="nav-links">
     <a href="#specialites">Spécialités</a>
-    <a href="/naturopathe-fertilite-pma.html">Fertilité</a>
     <a href="#about">Qui suis-je</a>
     <a href="#offre">Accompagnement</a>
-    <a href="/guide-sopk.html">Guide SOPK</a>
-    <a href="/blog/">Articles</a>
+    <div class="nav-drop">
+      <button type="button" class="nav-drop-btn" aria-haspopup="true" aria-expanded="false">Ressources <span aria-hidden="true">▾</span></button>
+      <div class="nav-drop-menu">
+        <a href="/guide-sopk.html">Guide SOPK</a>
+        <a href="/naturopathe-fertilite-pma.html">Fertilité</a>
+        <a href="/blog/">Articles</a>
+      </div>
+    </div>
     <a href="https://www.instagram.com/lacausecachee" target="_blank" rel="noopener">Instagram</a>
   </div>
   <div class="nav-right">
@@ -737,26 +763,6 @@
 
     </div>
 
-    <p class="offre-compare fu">Bilan initial (69€) + 3 rendez-vous de suivi (120€) = 189€ à la carte. L'accompagnement 3 mois (297€) y ajoute l'échange sur WhatsApp avec un point chaque semaine, ton espace de suivi en ligne et tes bonus.</p>
-
-    <div class="guide-encart fu">
-      <p class="guide-encart-n">14</p>
-      <div>
-        <p class="guide-encart-tag">Nouveau · Guide PDF</p>
-        <p class="guide-encart-title">SOPK : <em>par où commencer ?</em></p>
-        <p class="guide-encart-txt">Pas encore prête pour un accompagnement ? Commence chez toi, à ton rythme, avec un plan de 14 jours pour comprendre ton corps, retrouver ton énergie et apaiser ton cycle. Avec un bon de 20 € à utiliser ensuite sur le Bilan initial ou l'accompagnement.</p>
-      </div>
-      <a href="/guide-sopk.html" class="btn-p">Découvrir le guide</a>
-    </div>
-
-    <div id="cadeau" class="cadeau-encart fu">
-      <div>
-        <p class="cadeau-tag">Bon cadeau</p>
-        <p class="cadeau-title">Offre un moment <em>pour elle, ou pour eux</em></p>
-        <p class="cadeau-txt">Une sœur, une amie, ta maman qui a besoin de souffler ? Un couple en projet bébé ? Offre le Bilan initial (69€) ou l'accompagnement 3 mois (297€, ou 3 × 99€). Tu reçois son bon personnalisé par e-mail sous 12 h.</p>
-      </div>
-      <a href="/bons-cadeaux.html" class="btn-g">Offrir un bon cadeau</a>
-    </div>
   </div>
 </section>
 
@@ -788,6 +794,7 @@
     <a href="/blog/">Articles</a>
     <a href="/guide-sopk.html">Guide SOPK</a>
     <a href="/faq.html">FAQ</a>
+    <a href="/bons-cadeaux.html">Bons cadeaux</a>
     <a href="https://www.instagram.com/lacausecachee" target="_blank" rel="noopener">Instagram</a>
     <a href="mailto:lamenaturo@gmail.com">Contact</a>
     <a href="/cgv.html">Mentions légales</a>
@@ -806,6 +813,13 @@
 </div>
 
 <script>
+  // Menu Ressources : s'ouvre aussi au clic
+  (function(){
+    var d = document.querySelector('.nav-drop'); if (!d) return;
+    var b = d.querySelector('.nav-drop-btn');
+    b.addEventListener('click', function(e){ e.stopPropagation(); var o = d.classList.toggle('open'); b.setAttribute('aria-expanded', o); });
+    document.addEventListener('click', function(){ d.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); });
+  })();
   // Google Analytics : ne se charge qu'avec l'accord du visiteur.
   (function(){
     var GA_ID = 'G-X636W3KWGD';
