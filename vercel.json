@@ -9,5 +9,23 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/naturopathe-fertilite-pma.html",
+      "destination": "/le-nid",
+      "permanent": true
+    },
+    {
+      "source": "/le-nid.html",
+      "destination": "/le-nid",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/le-nid",
+      "destination": "/le-nid.html"
+    }
   ]
 }
