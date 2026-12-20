@@ -534,6 +534,13 @@
     .offre-notes { max-width: 820px; margin: 36px auto 0; display: grid; gap: 14px; }
     .offre-notes p { font-size: 13.5px; line-height: 1.75; color: var(--ink-mid); background: var(--surface); border-radius: 16px; padding: 16px 22px; box-shadow: 0 6px 24px rgba(59,36,24,0.06); }
     .offre-notes strong { color: var(--ink); font-weight: 500; }
+    /* Mobile : Le Nid remonte avant les cartes d'offres (sinon il arrive après 3 longues cartes) */
+    @media (max-width: 900px) {
+      #offre .inner { display: flex; flex-direction: column; }
+      #offre h2 { margin-bottom: 0; }
+      #offre .guide-encart { order: 1; margin-top: 24px; }
+      #offre .offre-grid, #offre .offre-notes { order: 2; }
+    }
   </style>
 </head>
 <body>
